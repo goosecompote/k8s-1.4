@@ -39,7 +39,7 @@
 ![Задание 1](/pic/pic02_zad1.png)  
 ![Задание 1](/pic/pic03_zad1.png)  
 ![Задание 1](/pic/pic04_zad1.png)  
-![Задание 1](/pic/pic05_zad1.png)  
+
 
 ---
 ## **Задание 2: Настройка Ingress**
@@ -59,9 +59,6 @@
    - Открывает `frontend` по пути `/`.
    - Открывает `backend` по пути `/api`.
 5. **Проверить доступность**:
-```bash
- curl <host>/
- curl <host>/api
 
  ![Задание 1](/pic/pic01_zad2.png)  
  ![Задание 1](/pic/pic02_zad2.png)  
